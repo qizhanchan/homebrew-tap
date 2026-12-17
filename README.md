@@ -2,6 +2,18 @@
 
 Homebrew tap for qizhanchan's apps.
 
+## goc
+
+The compiler of [goc](https://github.com/qizhanchan/goc), a systems language with Go-style syntax
+(macOS 15+, Apple Silicon).
+
+```bash
+brew install qizhanchan/tap/goc
+```
+
+If Homebrew 7 asks for [tap trust](https://docs.brew.sh/Tap-Trust), run
+`brew trust --formula qizhanchan/tap/goc` first. Remove with `brew uninstall goc`.
+
 ## go-code
 
 A code editor for Go and other languages (macOS 13+, Apple Silicon).
@@ -24,6 +36,9 @@ app › Open the first time, or run
 `xattr -dr com.apple.quarantine /Applications/go-code.app`.
 
 ## Maintaining
+
+`Formula/goc.rb` points at goc's GitHub release: push a `v*` tag there, wait for its Release
+workflow, then update `url`, `version` and `sha256`.
 
 `Casks/go-code.rb` and the release assets are produced by q-code-editor's
 `cmd/go-code/packaging/macos/app.sh release` (DMG → GitHub release here →
