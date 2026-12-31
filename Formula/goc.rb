@@ -1,9 +1,9 @@
 class Goc < Formula
   desc "Systems language with Go-style syntax, ownership and C/C++ interop"
   homepage "https://github.com/qizhanchan/goc"
-  url "https://github.com/qizhanchan/goc/releases/download/v0.1.4/goc-v0.1.4-darwin-arm64.tar.gz"
-  version "0.1.4"
-  sha256 "339d13d2daacb9c763eac1a4fb484bacb745af560ff563842c8c15022baff696"
+  url "https://github.com/qizhanchan/goc/releases/download/v0.1.5/goc-v0.1.5-darwin-arm64.tar.gz"
+  version "0.1.5"
+  sha256 "7e93b6c5c0ad583b4198227fba65d82b32a3d142ba18e6569e1b0751be1b81fe"
   license "Apache-2.0" => { with: "LLVM-exception" }
 
   depends_on arch: :arm64
